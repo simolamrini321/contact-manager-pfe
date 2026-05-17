@@ -1,0 +1,22 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Ahmed Kamali",
+      "email": "ahmed@etablissement.ma",
+      "phone": "+21211111111"
+    },
+    {
+      "id": 2,
+      "name": "Sara Mamoun",
+      "email": "sara@etablissement.ma",
+      "phone": "+21233333333"
+    },
+    {
+      "name": "mohamed Lamrini",
+      "email": "mohamedlamrini2003@gmail.com",
+      "phone": "+212771623156",
+      "id": 3
+    }
+  ]
+}
